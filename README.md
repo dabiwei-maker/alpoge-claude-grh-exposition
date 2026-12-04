@@ -6,6 +6,8 @@
 
 **[⬇ Download the PDF](https://github.com/dabiwei-maker/alpoge-claude-grh-exposition/raw/main/exposition_en_a4-narrow.pdf)**
 
+**Statements-only edition (4 December 2026):** [`exposition_en_statements-only_a4-narrow.pdf`](exposition_en_statements-only_a4-narrow.pdf) (169 pages). The same text as Version 1 with every proof omitted: each definition and result is stated with the name of its Lean declaration, and the proofs are those of the Lean development. Only the short running-text deductions of Theorems A and C from the results of their Parts are kept. **[⬇ Download](https://github.com/dabiwei-maker/alpoge-claude-grh-exposition/raw/main/exposition_en_statements-only_a4-narrow.pdf)**
+
 [中文说明见下方](#中文说明)
 
 ## What this is
@@ -36,6 +38,7 @@ The text of this exposition is licensed under the [Creative Commons Attribution 
 
 **作者：** Dabi Wei　**版本：** 第 1 版，2026 年 11 月 27 日（第一稿完成于 03:49 UTC，东京时间 12:49）
 **文件：** `exposition_en_a4-narrow.pdf`（英文，A4、四边 2.5 cm 页边，211 页）　[点此下载 PDF](https://github.com/dabiwei-maker/alpoge-claude-grh-exposition/raw/main/exposition_en_a4-narrow.pdf)
+**省略证明版（2026 年 12 月 4 日）：** `exposition_en_statements-only_a4-narrow.pdf`（169 页）。内容与第 1 版相同，只是省略了全部证明：每条定义和结果都标出对应的 Lean 声明名，证明以 Lean 开发为准；只保留了定理 A、C 由各自部分的结果推出的那两段正文推导。[点此下载](https://github.com/dabiwei-maker/alpoge-claude-grh-exposition/raw/main/exposition_en_statements-only_a4-narrow.pdf)
 
 本文是对 Levent Alpöge 与 Claude（Anthropic）合作得到的黎曼猜想及 Dirichlet *L* 函数广义黎曼猜想之证明的人类可读说明。该证明是一个 Lean 4 开发；本文依据 Luke Sernau（Anthropic）整理的精简版：[lsernau/grh-lean](https://github.com/lsernau/grh-lean) 的 `grh-compact` 目录，commit `72fead10`。文中每条定义和结果都标出对应的 Lean 声明名，附录 B 是全部声明的索引；Lean 开发中标为文献已知的结果收在附录 A，只引用、不重证。
 
